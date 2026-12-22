@@ -1,0 +1,7 @@
+[18:11:48] Starting deployment of FiveM Basic Server.
+[18:11:48] Running [task1:download_github]... ✔️
+[18:11:50] Running [task2:remove_path]... ✔️
+[18:11:50] Running [task3:download_file]... ✔️
+[18:11:50] All tasks completed.
+[18:11:50] Replacing all vars in server.cfg... ✔️
+[18:11:50] Deploy finished and folder validated. All done!

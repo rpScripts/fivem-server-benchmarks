@@ -1,0 +1,68 @@
+2026-12-22T19:12:13.777772772Z [    c-server-monitor]   _______  ______                           
+2026-12-22T19:12:13.777843687Z [    c-server-monitor]  |  ___\ \/ / ___|  ___ _ ____   _____ _ __ 
+2026-12-22T19:12:13.777847564Z [    c-server-monitor]  | |_   \  /\___ \ / _ \ '__\ \ / / _ \ '__|
+2026-12-22T19:12:13.777849318Z [    c-server-monitor]  |  _|  /  \ ___) |  __/ |   \ V /  __/ |   
+2026-12-22T19:12:13.777851191Z [    c-server-monitor]  |_|   /_/\_\____/ \___|_|    \_/ \___|_|   
+2026-12-22T19:12:13.777853175Z [    c-server-monitor] -------------------------------- txAdmin ---
+2026-12-22T19:12:13.777855640Z [    c-server-monitor] 
+2026-12-22T19:12:13.777858645Z [    c-scripting-core] Creating script environments for monitor
+2026-12-22T19:12:15.388820713Z [19:12:15][tx] Starting txAdmin v8.1.2/b38435/Lin...
+2026-12-22T19:12:15.394087214Z [19:12:15][tx] Server data will be saved in  /srv/txData/default 
+2026-12-22T19:12:15.411941955Z [19:12:15][tx:AdminStore] Created master account  bench  with credentials provided by Host Config.
+2026-12-22T19:12:15.736557757Z [19:12:15][tx:UpdateChecker] This version of txAdmin is outdated.
+2026-12-22T19:12:15.737352658Z [19:12:15][tx:UpdateChecker] A patch (bug fix) update is available for txAdmin.
+2026-12-22T19:12:15.738405149Z [19:12:15][tx:UpdateChecker] If you are experiencing any kind of issue, please update now.
+2026-12-22T19:12:15.739499860Z [19:12:15][tx:UpdateChecker] For more information: https://discord.gg/uAmsGa2
+2026-12-22T19:12:15.955751620Z [19:12:15][tx:Logger:Admin] [bench] logged in from 172.31.250.1 via password auth
+2026-12-22T19:12:16.173568024Z [19:12:16][tx:Logger:Admin] [bench] Config changes: general.serverName
+2026-12-22T19:12:16.176202582Z [19:12:16][tx:Logger:Admin] [bench] Changing global settings via setup stepper and started Deployer.
+2026-12-22T19:12:16.178250295Z [19:12:16][tx:Deployer] Deployer instance ready.
+2026-12-22T19:12:16.200449273Z [19:12:16][tx:FxRunner] Updating FXServer ConVars.
+2026-12-22T19:12:16.207799685Z [19:12:16][tx:Logger:Admin] [bench] Setting recipe.
+2026-12-22T19:12:16.223312384Z [19:12:16][tx:Logger:Admin] [bench] Running recipe.
+2026-12-22T19:12:16.225543475Z [19:12:16][tx:Deployer] Starting deployment of FiveM Basic Server.
+2026-12-22T19:12:16.228781261Z [19:12:16][tx:Deployer] Running [task1:download_github]...
+2026-12-22T19:12:18.303202997Z [19:12:18][tx:Deployer] Running [task2:remove_path]...
+2026-12-22T19:12:18.307171911Z [19:12:18][tx:Deployer] Running [task3:download_file]...
+2026-12-22T19:12:18.466749217Z [19:12:18][tx:Deployer] All tasks completed.
+2026-12-22T19:12:18.486026552Z [19:12:18][tx:Deployer] Replacing all vars in server.cfg... ✔️
+2026-12-22T19:12:18.486520441Z [19:12:18][tx:Deployer] Deploy finished and folder validated. All done!
+2026-12-22T19:12:19.349758519Z [19:12:19][tx] Saving modified file '/srv/txData/server/server.cfg'
+2026-12-22T19:12:19.363494490Z [19:12:19][tx:Logger:Admin] [bench] Config changes: server.dataPath
+2026-12-22T19:12:19.364662962Z [19:12:19][tx:Logger:Admin] [bench] Completed and committed server deploy.
+2026-12-22T19:12:19.589607085Z [19:12:19][tx:FXProc][112] FXServer Started!
+2026-12-22T19:12:19.600261749Z ║             TXADMIN║ ================================================================
+2026-12-22T19:12:19.601077860Z ║             TXADMIN║ ======== [112] FXServer Starting - 12/22/2026, 7:12:19 PM       
+2026-12-22T19:12:19.601172912Z ║             TXADMIN║ ================================================================
+2026-12-22T19:12:20.161443850Z [                 cmd] Argument count mismatch (passed 1, wanted 2)
+2026-12-22T19:12:20.161473226Z [           resources] Scanning resources.
+2026-12-22T19:12:20.212947064Z [           resources] Found 20 resources.
+2026-12-22T19:12:20.214964940Z [          svadhesive] Authenticating server license key...
+2026-12-22T19:12:20.360590635Z [          svadhesive] Server license key authentication succeeded. Welcome!
+2026-12-22T19:12:20.547036697Z [    c-scripting-core] Creating script environments for monitor
+2026-12-22T19:12:20.826240185Z [      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+2026-12-22T19:12:20.907577541Z [           resources] Started resource monitor
+2026-12-22T19:12:20.907598532Z [                 cmd] Argument count mismatch (passed 1, wanted 2)
+2026-12-22T19:12:21.046708200Z [    c-scripting-core] Creating script environments for mapmanager
+2026-12-22T19:12:21.053989892Z [           resources] Started resource mapmanager
+2026-12-22T19:12:21.057115664Z [    c-scripting-core] Creating script environments for chat
+2026-12-22T19:12:21.083377425Z [           resources] Started resource chat
+2026-12-22T19:12:21.093480832Z [           resources] Started resource spawnmanager
+2026-12-22T19:12:21.100077581Z [   script:mapmanager] Started gametype Freeroam
+2026-12-22T19:12:21.100114582Z [           resources] Started resource basic-gamemode
+2026-12-22T19:12:21.100118259Z [ citizen-server-impl] Couldn't find resource hardcap.
+2026-12-22T19:12:21.182152791Z [   script:mapmanager] Started map fivem-map-hipster
+2026-12-22T19:12:21.182180615Z [           resources] Started resource fivem-map-hipster
+2026-12-22T19:12:31.371472717Z ]0;(0) Recipe benchmark - txAdmin - txAdmin[19:12:31][tx] 
+2026-12-22T19:12:31.371532792Z [19:12:31][tx]    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+2026-12-22T19:12:31.371688628Z [19:12:31][tx]    ┃                                    ┃
+2026-12-22T19:12:31.371835307Z [19:12:31][tx]    ┃     All ready! Please access:      ┃
+2026-12-22T19:12:31.371845115Z [19:12:31][tx]    ┃    http://your-public-ip:40120/    ┃
+2026-12-22T19:12:31.371855024Z [19:12:31][tx]    ┃                                    ┃
+2026-12-22T19:12:31.371964172Z [19:12:31][tx]    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+2026-12-22T19:12:31.371972387Z [19:12:31][tx] 
+2026-12-22T19:12:31.373576857Z [19:12:31][tx] To be able to access txAdmin from the internet open port 40120
+2026-12-22T19:12:31.373674903Z [19:12:31][tx] on your OS Firewall as well as in the hosting provider.
+2026-12-22T19:12:31.376110884Z [19:12:31][tx:FxRunner] The server has already started.
+2026-12-22T19:18:16.489009743Z ]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin]0;(0) Recipe benchmark - txAdmin - txAdmin[ citizen-server-impl] sync thread hitch warning: timer interval of 742 milliseconds
+2026-12-22T19:18:16.489045832Z [ citizen-server-impl] server thread hitch warning: timer interval of 750 milliseconds

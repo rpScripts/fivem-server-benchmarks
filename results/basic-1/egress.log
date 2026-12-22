@@ -1,0 +1,87 @@
+.:53 on 172.31.250.3
+CoreDNS-1.11.1
+linux/amd64, go1.22.5, 
+[INFO] EGRESS dns A gss.cfx-services.net.
+[INFO] EGRESS dns AAAA gss.cfx-services.net.
+EGRESS tls gss.cfx-services.net 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A ipv4.jsonip.com.
+[INFO] EGRESS dns AAAA ipv4.jsonip.com.
+[INFO] EGRESS dns A cfx.re.
+[INFO] EGRESS dns A changelogs-live.fivem.net.
+[INFO] EGRESS dns AAAA changelogs-live.fivem.net.
+EGRESS tls ipv4.jsonip.com 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns AAAA raw.githubusercontent.com.
+[INFO] EGRESS dns A raw.githubusercontent.com.
+[INFO] EGRESS dns AAAA api.github.com.
+[INFO] EGRESS dns A api.github.com.
+[INFO] EGRESS dns A ipv4.jsonip.com.
+[INFO] EGRESS dns AAAA ipv4.jsonip.com.
+EGRESS tls ipv4.jsonip.com 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A codeload.github.com.
+[INFO] EGRESS dns AAAA codeload.github.com.
+[INFO] EGRESS dns AAAA ipv4.jsonip.com.
+[INFO] EGRESS dns A ipv4.jsonip.com.
+EGRESS tls ipv4.jsonip.com 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A api.ipify.org.
+[INFO] EGRESS dns AAAA api.ipify.org.
+EGRESS tls api.ipify.org 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A gss.cfx-services.net.
+[INFO] EGRESS dns AAAA gss.cfx-services.net.
+EGRESS tls gss.cfx-services.net 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A portal-api.cfx.re.
+[INFO] EGRESS dns AAAA api.ipify.org.
+[INFO] EGRESS dns A api.ipify.org.
+EGRESS tls api.ipify.org 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A servers-frontend.fivem.net.
+[INFO] EGRESS dns A cfx.re.
+EGRESS tls changelogs-live.fivem.net 443 -> [ip]:443 200 7061
+[INFO] EGRESS dns A gss.cfx-services.net.
+[INFO] EGRESS dns AAAA gss.cfx-services.net.
+EGRESS tls gss.cfx-services.net 443 -> 127.0.0.1:9 502 0
+EGRESS tls api.github.com 443 -> [ip]:443 200 4532
+[INFO] EGRESS dns AAAA api.ipify.org.
+[INFO] EGRESS dns A api.ipify.org.
+EGRESS tls api.ipify.org 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A www.l2.io.
+[INFO] EGRESS dns AAAA www.l2.io.
+EGRESS tls www.l2.io 443 -> 127.0.0.1:9 502 0
+EGRESS tls codeload.github.com 443 -> [ip]:443 200 379478
+[INFO] EGRESS dns A www.l2.io.
+[INFO] EGRESS dns AAAA www.l2.io.
+EGRESS tls www.l2.io 443 -> 127.0.0.1:9 502 0
+EGRESS tls raw.githubusercontent.com 443 -> [ip]:443 200 8912
+[INFO] EGRESS dns AAAA www.l2.io.
+[INFO] EGRESS dns A www.l2.io.
+EGRESS tls www.l2.io 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A api.my-ip.io.
+[INFO] EGRESS dns AAAA api.my-ip.io.
+EGRESS tls api.my-ip.io 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns AAAA api.my-ip.io.
+[INFO] EGRESS dns A api.my-ip.io.
+EGRESS tls api.my-ip.io 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns AAAA api.my-ip.io.
+[INFO] EGRESS dns A api.my-ip.io.
+EGRESS tls api.my-ip.io 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A api.myip.com.
+[INFO] EGRESS dns AAAA api.myip.com.
+EGRESS tls api.myip.com 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns AAAA api.myip.com.
+[INFO] EGRESS dns A api.myip.com.
+EGRESS tls api.myip.com 443 -> 127.0.0.1:9 502 0
+[INFO] EGRESS dns A api.myip.com.
+[INFO] EGRESS dns AAAA api.myip.com.
+EGRESS tls api.myip.com 443 -> 127.0.0.1:9 502 0
+EGRESS tls portal-api.cfx.re 443 -> [ip]:443 200 5962
+EGRESS tls servers-frontend.fivem.net 443 -> [ip]:443 200 4493
+EGRESS tls cfx.re 443 -> [ip]:443 200 4559
+[INFO] EGRESS dns A servers-frontend.fivem.net.
+[INFO] EGRESS dns A cfx.re.
+EGRESS tls cfx.re 443 -> [ip]:443 200 5974
+EGRESS tls servers-frontend.fivem.net 443 -> [ip]:443 200 4499
+EGRESS tls cfx.re 443 -> [ip]:443 200 4512
+[INFO] EGRESS dns A servers-frontend.fivem.net.
+[INFO] EGRESS dns A cfx.re.
+EGRESS tls servers-frontend.fivem.net 443 -> [ip]:443 200 4499
+[INFO] EGRESS dns A servers-frontend.fivem.net.
+EGRESS tls cfx.re 443 -> [ip]:443 200 4517
+EGRESS tls servers-frontend.fivem.net 443 -> [ip]:443 200 4500

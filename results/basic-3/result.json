@@ -1,0 +1,72 @@
+{
+ "recipe": "basic",
+ "run": 3,
+ "artifact": "38435",
+ "date": "2026-12-22T20:12:51Z",
+ "recipe_url": "https://raw.githubusercontent.com/citizenfx/txAdmin-recipes/refs/heads/main/default-fivem/recipe.yaml",
+ "recipe_sha256": "7b368b280b1613506c4be07ee97baa6360e4b1616f243f88b076695eeb1b2103",
+ "status": "done",
+ "txadmin_up_s": 3.1,
+ "recipe_s": 2.1,
+ "github_quota_before": 48,
+ "github_quota_after": 48,
+ "fx_cpu_pct_of_core": 34.3,
+ "fx_container_mb": 286,
+ "fx_container_peak_mb": 436,
+ "fx_rss_mb": 825,
+ "fx_processes": [
+  {
+   "pid": 1,
+   "ppid": 0,
+   "rss_kb": 429824,
+   "cmd": "/opt/fx/alpine/opt/cfx-server/ld-musl-x86_64.so.1 --library-path /opt/fx/alpine/usr/lib/v8"
+  },
+  {
+   "pid": 112,
+   "ppid": 1,
+   "rss_kb": 399688,
+   "cmd": "/opt/fx/alpine/opt/cfx-server/ld-musl-x86_64.so.1 --library-path /opt/fx/alpine/usr/lib/v8"
+  },
+  {
+   "pid": 113,
+   "ppid": 112,
+   "rss_kb": 7336,
+   "cmd": "/opt/fx/alpine/opt/cfx-server/ld-musl-x86_64.so.1 --library-path /opt/fx/alpine/usr/lib/v8"
+  },
+  {
+   "pid": 4,
+   "ppid": 1,
+   "rss_kb": 8380,
+   "cmd": "/opt/fx/alpine/opt/cfx-server/ld-musl-x86_64.so.1 --library-path /opt/fx/alpine/usr/lib/v8"
+  }
+ ],
+ "db_cpu_pct_of_core": 0.1,
+ "db_container_mb": 101,
+ "db_container_peak_mb": 219,
+ "db_rss_mb": 157,
+ "db_processes": [
+  {
+   "pid": 1,
+   "ppid": 0,
+   "rss_kb": 160284,
+   "cmd": "mariadbd --skip-name-resolve "
+  }
+ ],
+ "resources_started": 6,
+ "boot_s": 2.1,
+ "server_folder_mb": 14.2,
+ "db_growth_mb": 0.0,
+ "db_tables": 0,
+ "started": [
+  "basic-gamemode",
+  "chat",
+  "fivem-map-skater",
+  "mapmanager",
+  "monitor",
+  "spawnmanager"
+ ],
+ "console_errors": [
+  "[ citizen-server-impl] Couldn't find resource hardcap."
+ ],
+ "download_mb": 0.4
+}

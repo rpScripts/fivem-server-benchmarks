@@ -1,0 +1,4 @@
+recipe,completed_runs,recipe_s,boot_s,fx_container_mb,fx_container_peak_mb,fx_cpu_pct_of_core,db_container_mb,db_container_peak_mb,db_cpu_pct_of_core,resources_started,server_folder_mb,db_growth_mb,db_tables,download_mb
+basic,3,2.1,2.1,286,436,33.0,101,221,0.1,6,14.2,0.0,0,0.4
+esx,3,52.5,7.2,440,763,37.3,122,218,0.1,64,127.3,67.5,35,41.2
+qbox,3,120.4,11.1,502,1080,38.9,114,221,0.1,81,202.7,67.7,41,98.5

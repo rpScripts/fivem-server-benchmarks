@@ -1,0 +1,22 @@
+[19:23:43] Starting deployment of ESX Legacy.
+[19:23:43] Running [task1:download_github]... ✔️
+[19:23:45] Running [task2:remove_path]... ✔️
+[19:23:45] Running [task3:download_github]... ✔️
+[19:23:45] Running [task4:move_path]... ✔️
+[19:23:45] Running [task5:move_path]... ✔️
+[19:23:45] Running [task6:connect_database]... ✔️
+[19:23:45] Running [task7:download_github]... ✔️
+[19:23:56] Running [task8:query_database]... ✔️
+[19:23:57] Running [task9:download_github]... ✔️
+[19:24:25] Running [task10:move_path]... ✔️
+[19:24:25] Running [task11:move_path]... ✔️
+[19:24:25] Running [task12:download_github]... ✔️
+[19:24:29] Running [task13:download_github]... ✔️
+[19:24:30] Running [task14:download_file]... ✔️
+[19:24:30] Running [task15:unzip]... ✔️
+[19:24:31] Running [task16:download_file]... ✔️
+[19:24:32] Running [task17:unzip]... ✔️
+[19:24:35] Running [task18:remove_path]... ✔️
+[19:24:35] All tasks completed.
+[19:24:35] Replacing all vars in server.cfg... ✔️
+[19:24:35] Deploy finished and folder validated. All done!

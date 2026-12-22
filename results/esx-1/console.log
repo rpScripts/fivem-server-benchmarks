@@ -1,0 +1,273 @@
+2026-12-22T18:23:11.892660773Z [    c-server-monitor]   _______  ______                           
+2026-12-22T18:23:11.892722090Z [    c-server-monitor]  |  ___\ \/ / ___|  ___ _ ____   _____ _ __ 
+2026-12-22T18:23:11.892725446Z [    c-server-monitor]  | |_   \  /\___ \ / _ \ '__\ \ / / _ \ '__|
+2026-12-22T18:23:11.892727210Z [    c-server-monitor]  |  _|  /  \ ___) |  __/ |   \ V /  __/ |   
+2026-12-22T18:23:11.892729113Z [    c-server-monitor]  |_|   /_/\_\____/ \___|_|    \_/ \___|_|   
+2026-12-22T18:23:11.892731037Z [    c-server-monitor] -------------------------------- txAdmin ---
+2026-12-22T18:23:11.892733572Z [    c-server-monitor] 
+2026-12-22T18:23:11.892737038Z [    c-scripting-core] Creating script environments for monitor
+2026-12-22T18:23:13.476767098Z [18:23:13][tx] Starting txAdmin v8.1.2/b38435/Lin...
+2026-12-22T18:23:13.480707939Z [18:23:13][tx] Server data will be saved in  /srv/txData/default 
+2026-12-22T18:23:13.496083136Z [18:23:13][tx:AdminStore] Created master account  bench  with credentials provided by Host Config.
+2026-12-22T18:23:13.789216877Z [18:23:13][tx:UpdateChecker] This version of txAdmin is outdated.
+2026-12-22T18:23:13.790671943Z [18:23:13][tx:UpdateChecker] A patch (bug fix) update is available for txAdmin.
+2026-12-22T18:23:13.792317781Z [18:23:13][tx:UpdateChecker] If you are experiencing any kind of issue, please update now.
+2026-12-22T18:23:13.793838061Z [18:23:13][tx:UpdateChecker] For more information: https://discord.gg/uAmsGa2
+2026-12-22T18:23:14.072036110Z [18:23:14][tx:Logger:Admin] [bench] logged in from 172.31.250.1 via password auth
+2026-12-22T18:23:14.316421152Z [18:23:14][tx:Logger:Admin] [bench] Config changes: general.serverName
+2026-12-22T18:23:14.322223752Z [18:23:14][tx:Logger:Admin] [bench] Changing global settings via setup stepper and started Deployer.
+2026-12-22T18:23:14.324483107Z [18:23:14][tx:Deployer] Deployer instance ready.
+2026-12-22T18:23:14.346611642Z [18:23:14][tx:FxRunner] Updating FXServer ConVars.
+2026-12-22T18:23:14.354886673Z [18:23:14][tx:Logger:Admin] [bench] Setting recipe.
+2026-12-22T18:23:14.396784709Z [18:23:14][tx:Logger:Admin] [bench] Running recipe.
+2026-12-22T18:23:14.398273769Z [18:23:14][tx:Deployer] Starting deployment of ESX Legacy.
+2026-12-22T18:23:14.400424537Z [18:23:14][tx:Deployer] Running [task1:download_github]...
+2026-12-22T18:23:15.890636596Z [18:23:15][tx:Deployer] Running [task2:remove_path]...
+2026-12-22T18:23:15.894761997Z [18:23:15][tx:Deployer] Running [task3:download_github]...
+2026-12-22T18:23:16.551425738Z [18:23:16][tx:Deployer] Running [task4:move_path]...
+2026-12-22T18:23:16.570568857Z [18:23:16][tx:Deployer] Running [task5:move_path]...
+2026-12-22T18:23:16.589492300Z [18:23:16][tx:Deployer] Running [task6:connect_database]...
+2026-12-22T18:23:16.608223687Z [18:23:16][tx:Deployer] Running [task7:download_github]...
+2026-12-22T18:23:26.837864675Z [18:23:26][tx:Deployer] Running [task8:query_database]...
+2026-12-22T18:23:28.016673837Z ]0;(0) Recipe benchmark - txAdmin - txAdmin[18:23:28][tx:Deployer] Running [task9:download_github]...
+2026-12-22T18:23:29.494906578Z [18:23:29][tx] 
+2026-12-22T18:23:29.495252444Z [18:23:29][tx]    ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+2026-12-22T18:23:29.495495487Z [18:23:29][tx]    ┃                                    ┃
+2026-12-22T18:23:29.495506959Z [18:23:29][tx]    ┃     All ready! Please access:      ┃
+2026-12-22T18:23:29.495544039Z [18:23:29][tx]    ┃    http://your-public-ip:40120/    ┃
+2026-12-22T18:23:29.495555561Z [18:23:29][tx]    ┃                                    ┃
+2026-12-22T18:23:29.495608141Z [18:23:29][tx]    ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+2026-12-22T18:23:29.495672603Z [18:23:29][tx] 
+2026-12-22T18:23:29.499519175Z [18:23:29][tx] To be able to access txAdmin from the internet open port 40120
+2026-12-22T18:23:29.499701412Z [18:23:29][tx] on your OS Firewall as well as in the hosting provider.
+2026-12-22T18:23:29.500983258Z [18:23:29][tx:FxRunner] Please open txAdmin on the browser to configure your server.
+2026-12-22T18:23:56.206476071Z ]0;(0) Recipe benchmark - txAdmin - txAdmin[18:23:56][tx:Deployer] Running [task10:move_path]...
+2026-12-22T18:23:56.228113071Z [18:23:56][tx:Deployer] Running [task11:move_path]...
+2026-12-22T18:23:56.249262746Z [18:23:56][tx:Deployer] Running [task12:download_github]...
+2026-12-22T18:23:59.567563528Z ]0;(0) Recipe benchmark - txAdmin - txAdmin[18:23:59][tx:Deployer] Running [task13:download_github]...
+2026-12-22T18:24:00.831346039Z [18:24:00][tx:Deployer] Running [task14:download_file]...
+2026-12-22T18:24:01.407651478Z [18:24:01][tx:Deployer] Running [task15:unzip]...
+2026-12-22T18:24:02.034592694Z [18:24:02][tx:RecipeEngine] Extracted 12 entries
+2026-12-22T18:24:02.040636203Z [18:24:02][tx:Deployer] Running [task16:download_file]...
+2026-12-22T18:24:02.822415458Z [18:24:02][tx:Deployer] Running [task17:unzip]...
+2026-12-22T18:24:06.273453563Z [18:24:06][tx:RecipeEngine] Extracted 200 entries
+2026-12-22T18:24:06.276561651Z [18:24:06][tx:Deployer] Running [task18:remove_path]...
+2026-12-22T18:24:06.323250024Z [18:24:06][tx:Deployer] All tasks completed.
+2026-12-22T18:24:06.342934653Z [18:24:06][tx:Deployer] Replacing all vars in server.cfg... ✔️
+2026-12-22T18:24:06.344626469Z [18:24:06][tx:Deployer] Deploy finished and folder validated. All done!
+2026-12-22T18:24:06.981681542Z [18:24:06][tx] Saving modified file '/srv/txData/server/server.cfg'
+2026-12-22T18:24:06.995759033Z [18:24:06][tx:Logger:Admin] [bench] Config changes: server.dataPath
+2026-12-22T18:24:06.997956039Z [18:24:06][tx:Logger:Admin] [bench] Completed and committed server deploy.
+2026-12-22T18:24:07.141280232Z [18:24:07][tx:FXProc][127] FXServer Started!
+2026-12-22T18:24:07.145362422Z ║             TXADMIN║ ================================================================
+2026-12-22T18:24:07.145595395Z ║             TXADMIN║ ======== [127] FXServer Starting - 12/22/2026, 6:24:07 PM       
+2026-12-22T18:24:07.145893952Z ║             TXADMIN║ ================================================================
+2026-12-22T18:24:07.725117019Z [                 cmd] Argument count mismatch (passed 1, wanted 2)
+2026-12-22T18:24:07.725165200Z [           resources] Scanning resources.
+2026-12-22T18:24:07.915889289Z [           resources] Found 82 resources.
+2026-12-22T18:24:07.915924065Z [          svadhesive] Authenticating server license key...
+2026-12-22T18:24:08.050621989Z [          svadhesive] Server license key authentication succeeded. Welcome!
+2026-12-22T18:24:08.279750793Z [    c-scripting-core] Creating script environments for monitor
+2026-12-22T18:24:08.625980029Z [      script:monitor] [txAdmin] Resource v8.1.2 threads and commands set up. All Ready.
+2026-12-22T18:24:08.721340424Z [           resources] Started resource monitor
+2026-12-22T18:24:08.722778769Z [                 cmd] Argument count mismatch (passed 1, wanted 2)
+2026-12-22T18:24:09.054640604Z [    c-scripting-core] Creating script environments for chat
+2026-12-22T18:24:09.072321473Z [           resources] Started resource chat
+2026-12-22T18:24:09.074846894Z [    c-scripting-core] Creating script environments for oxmysql
+2026-12-22T18:24:09.605110492Z [           resources] Started resource oxmysql
+2026-12-22T18:24:09.611027440Z [    c-scripting-core] Creating script environments for esx_lib
+2026-12-22T18:24:09.702988563Z [           resources] Started resource esx_lib
+2026-12-22T18:24:09.717753711Z [    c-scripting-core] Creating script environments for es_extended
+2026-12-22T18:24:09.864477477Z [  script:es_extended] [INFO] Running migrations for ESX version v1.13.3
+2026-12-22T18:24:09.926326689Z [           resources] Started resource es_extended
+2026-12-22T18:24:09.929734346Z [    c-scripting-core] Creating script environments for cron
+2026-12-22T18:24:09.952750660Z [           resources] Started resource cron
+2026-12-22T18:24:09.957347849Z [           resources] Started resource esx_chat_theme
+2026-12-22T18:24:09.960836310Z [    c-scripting-core] Creating script environments for esx_context
+2026-12-22T18:24:09.984342365Z [           resources] Started resource esx_context
+2026-12-22T18:24:09.987541205Z [    c-scripting-core] Creating script environments for esx_identity
+2026-12-22T18:24:10.073356476Z [           resources] Started resource esx_identity
+2026-12-22T18:24:10.075282938Z [    c-scripting-core] Creating script environments for esx_inventory
+2026-12-22T18:24:10.120558766Z [           resources] Started resource esx_inventory
+2026-12-22T18:24:10.130510563Z [           resources] Started resource esx_loadingscreen
+2026-12-22T18:24:10.131922938Z [    c-scripting-core] Creating script environments for esx_menu_default
+2026-12-22T18:24:10.161884984Z [           resources] Started resource esx_menu_default
+2026-12-22T18:24:10.163211927Z [    c-scripting-core] Creating script environments for esx_menu_dialog
+2026-12-22T18:24:10.188831168Z [           resources] Started resource esx_menu_dialog
+2026-12-22T18:24:10.200674432Z [           resources] Started resource esx_menu_list
+2026-12-22T18:24:10.231700711Z [           resources] Started resource skinchanger
+2026-12-22T18:24:10.231739846Z [    c-scripting-core] Creating script environments for esx_skin
+2026-12-22T18:24:10.277690195Z [           resources] Started resource esx_skin
+2026-12-22T18:24:10.277724260Z [    c-scripting-core] Creating script environments for esx_multicharacter
+2026-12-22T18:24:10.381169886Z [           resources] Started resource esx_multicharacter
+2026-12-22T18:24:10.381199422Z [    c-scripting-core] Creating script environments for esx_notify
+2026-12-22T18:24:10.381202658Z [           resources] Started resource esx_notify
+2026-12-22T18:24:10.383096468Z [    c-scripting-core] Creating script environments for esx_progressbar
+2026-12-22T18:24:10.417663939Z [           resources] Started resource esx_progressbar
+2026-12-22T18:24:10.419290421Z [    c-scripting-core] Creating script environments for esx_textui
+2026-12-22T18:24:10.449299426Z [           resources] Started resource esx_textui
+2026-12-22T18:24:10.451951768Z [    c-scripting-core] Creating script environments for esx_whitelist
+2026-12-22T18:24:10.512006420Z [           resources] Started resource esx_whitelist
+2026-12-22T18:24:10.594035253Z [           resources] Started resource bob74_ipl
+2026-12-22T18:24:10.599494220Z [           resources] Started resource cfxlua-require
+2026-12-22T18:24:10.625914814Z [    c-scripting-core] Creating script environments for ox_lib
+2026-12-22T18:24:11.083197528Z [           resources] Started resource ox_lib
+2026-12-22T18:24:11.086363928Z [    c-scripting-core] Creating script environments for pma-voice
+2026-12-22T18:24:11.311828977Z [           resources] Started resource pma-voice
+2026-12-22T18:24:11.315872273Z [    c-scripting-core] Creating script environments for esx_datastore
+2026-12-22T18:24:11.339726659Z [           resources] Started resource esx_datastore
+2026-12-22T18:24:11.341498697Z [    c-scripting-core] Creating script environments for esx_accessories
+2026-12-22T18:24:11.377268775Z [           resources] Started resource esx_accessories
+2026-12-22T18:24:11.377298912Z [    c-scripting-core] Creating script environments for esx_accessorymanager
+2026-12-22T18:24:11.412639463Z [           resources] Started resource esx_accessorymanager
+2026-12-22T18:24:11.415211452Z [    c-scripting-core] Creating script environments for esx_addonaccount
+2026-12-22T18:24:11.442347046Z [           resources] Started resource esx_addonaccount
+2026-12-22T18:24:11.443882625Z [    c-scripting-core] Creating script environments for esx_addoninventory
+2026-12-22T18:24:11.468673381Z [           resources] Started resource esx_addoninventory
+2026-12-22T18:24:11.469923708Z [    c-scripting-core] Creating script environments for esx_adminmenu
+2026-12-22T18:24:11.517326218Z [  script:es_extended] [WARNING] Command "goto" already registered, overriding command
+2026-12-22T18:24:11.517367557Z [  script:es_extended] [WARNING] Command "bring" already registered, overriding command
+2026-12-22T18:24:11.554466439Z [           resources] Started resource esx_adminmenu
+2026-12-22T18:24:11.557875771Z [    c-scripting-core] Creating script environments for esx_death
+2026-12-22T18:24:11.595732275Z [           resources] Started resource esx_death
+2026-12-22T18:24:11.601362467Z [    c-scripting-core] Creating script environments for esx_vehicleshop
+2026-12-22T18:24:11.653007442Z [           resources] Started resource esx_vehicleshop
+2026-12-22T18:24:11.655577127Z [    c-scripting-core] Creating script environments for esx_ambulancejob
+2026-12-22T18:24:11.695052106Z [           resources] Started resource esx_ambulancejob
+2026-12-22T18:24:11.695073888Z [    c-scripting-core] Creating script environments for esx_animations
+2026-12-22T18:24:11.727684790Z [           resources] Started resource esx_animations
+2026-12-22T18:24:11.729296173Z [    c-scripting-core] Creating script environments for esx_banking
+2026-12-22T18:24:11.775365709Z [           resources] Started resource esx_banking
+2026-12-22T18:24:11.776923861Z [    c-scripting-core] Creating script environments for esx_barbershop
+2026-12-22T18:24:11.832505720Z [           resources] Started resource esx_barbershop
+2026-12-22T18:24:11.838971792Z [    c-scripting-core] Creating script environments for esx_status
+2026-12-22T18:24:11.889799934Z [           resources] Started resource esx_status
+2026-12-22T18:24:11.891232948Z [    c-scripting-core] Creating script environments for esx_basicneeds
+2026-12-22T18:24:11.937826841Z [           resources] Started resource esx_basicneeds
+2026-12-22T18:24:11.937852309Z [    c-scripting-core] Creating script environments for esx_billing
+2026-12-22T18:24:11.983967872Z [           resources] Started resource esx_billing
+2026-12-22T18:24:11.985705817Z [    c-scripting-core] Creating script environments for esx_boat
+2026-12-22T18:24:12.035263323Z [           resources] Started resource esx_boat
+2026-12-22T18:24:12.044199731Z [    c-scripting-core] Creating script environments for esx_clotheshop
+2026-12-22T18:24:12.084318886Z [           resources] Started resource esx_clotheshop
+2026-12-22T18:24:12.085934948Z [    c-scripting-core] Creating script environments for esx_cruisecontrol
+2026-12-22T18:24:12.119634999Z [           resources] Started resource esx_cruisecontrol
+2026-12-22T18:24:12.121416637Z [    c-scripting-core] Creating script environments for esx_license
+2026-12-22T18:24:12.153351553Z [           resources] Started resource esx_license
+2026-12-22T18:24:12.153409244Z [    c-scripting-core] Creating script environments for esx_dmvschool
+2026-12-22T18:24:12.219634164Z [           resources] Started resource esx_dmvschool
+2026-12-22T18:24:12.224798401Z [    c-scripting-core] Creating script environments for esx_drugs
+2026-12-22T18:24:12.262411371Z ]0;(0) Recipe benchmark - txAdmin - txAdmin[           resources] Started resource esx_drugs
+2026-12-22T18:24:12.265277390Z [    c-scripting-core] Creating script environments for esx_garage
+2026-12-22T18:24:12.668951406Z [           resources] Started resource esx_garage
+2026-12-22T18:24:12.670972879Z [    c-scripting-core] Creating script environments for esx_hud
+2026-12-22T18:24:12.744606063Z [           resources] Started resource esx_hud
+2026-12-22T18:24:12.746575155Z [    c-scripting-core] Creating script environments for esx_joblisting
+2026-12-22T18:24:12.817579030Z [           resources] Started resource esx_joblisting
+2026-12-22T18:24:12.820048344Z [    c-scripting-core] Creating script environments for esx_jobs
+2026-12-22T18:24:12.862863895Z [           resources] Started resource esx_jobs
+2026-12-22T18:24:12.864047255Z [    c-scripting-core] Creating script environments for esx_lscustom
+2026-12-22T18:24:12.926741313Z [           resources] Started resource esx_lscustom
+2026-12-22T18:24:12.929916069Z [    c-scripting-core] Creating script environments for esx_society
+2026-12-22T18:24:12.979602761Z [           resources] Started resource esx_society
+2026-12-22T18:24:12.988825262Z [    c-scripting-core] Creating script environments for esx_mechanicjob
+2026-12-22T18:24:13.052447886Z [           resources] Started resource esx_mechanicjob
+2026-12-22T18:24:13.053862575Z [    c-scripting-core] Creating script environments for esx_optionalneeds
+2026-12-22T18:24:13.081586918Z [           resources] Started resource esx_optionalneeds
+2026-12-22T18:24:13.083009001Z [    c-scripting-core] Creating script environments for esx_pausemenu
+2026-12-22T18:24:13.149504366Z [           resources] Started resource esx_pausemenu
+2026-12-22T18:24:13.151447980Z [    c-scripting-core] Creating script environments for esx_policejob
+2026-12-22T18:24:13.211268787Z [           resources] Started resource esx_policejob
+2026-12-22T18:24:13.213346707Z [    c-scripting-core] Creating script environments for esx_property
+2026-12-22T18:24:13.291246121Z [           resources] Started resource esx_property
+2026-12-22T18:24:13.297307303Z [    c-scripting-core] Creating script environments for esx_rpchat
+2026-12-22T18:24:13.332956410Z [           resources] Started resource esx_rpchat
+2026-12-22T18:24:13.336068807Z [    c-scripting-core] Creating script environments for esx_scoreboard
+2026-12-22T18:24:13.370726289Z [script:esx_scoreboar] [esx_scoreboard] Scoreboard started successfully
+2026-12-22T18:24:13.373869544Z [           resources] Started resource esx_scoreboard
+2026-12-22T18:24:13.375240931Z [    c-scripting-core] Creating script environments for esx_service
+2026-12-22T18:24:13.413468460Z [           resources] Started resource esx_service
+2026-12-22T18:24:13.414980595Z [    c-scripting-core] Creating script environments for esx_shops
+2026-12-22T18:24:13.491525703Z [           resources] Started resource esx_shops
+2026-12-22T18:24:13.496167167Z [    c-scripting-core] Creating script environments for esx_taxijob
+2026-12-22T18:24:13.560234796Z [           resources] Started resource esx_taxijob
+2026-12-22T18:24:13.563691668Z [    c-scripting-core] Creating script environments for esx_weaponshop
+2026-12-22T18:24:13.709372751Z [           resources] Started resource esx_weaponshop
+2026-12-22T18:24:13.715446517Z [    c-scripting-core] Creating script environments for esx_weather
+2026-12-22T18:24:13.771421463Z [           resources] Started resource esx_weather
+2026-12-22T18:24:13.901785299Z [       script:ox_lib] Warning: Found 2 unsafe convars values.
+2026-12-22T18:24:13.901815877Z [       script:ox_lib] • sv_stateBagStrictMode false (recommended true)
+2026-12-22T18:24:13.901818141Z [       script:ox_lib] • sv_protectServerEntities false (recommended true)
+2026-12-22T18:24:13.903824635Z [       script:ox_lib] See https://docs.fivem.net/docs/server-manual/server-commands/ for details.
+2026-12-22T18:24:13.996997713Z [ citizen-server-impl] server thread hitch warning: timer interval of 160 milliseconds
+2026-12-22T18:24:14.127233656Z [      script:oxmysql] [10.11.20-MariaDB-ubu2204] Database server connection established!
+2026-12-22T18:24:14.372216607Z [  script:es_extended] [SUCCESS] Successfully completed migrations for ESX version v1.13.3
+2026-12-22T18:24:14.373997734Z [  script:es_extended] [INFO] Running migrations for ESX version v1.13.5
+2026-12-22T18:24:14.374012251Z [  script:es_extended] [esx_migration:v1.13.5:jobTypes] Adding job type column to jobs table.
+2026-12-22T18:24:14.386531540Z [  script:es_extended] [esx_migration:v1.13.5:jobTypes] Column already exists, migration not needed.
+2026-12-22T18:24:14.390280637Z [  script:es_extended] [SUCCESS] Successfully completed migrations for ESX version v1.13.5
+2026-12-22T18:24:14.395275171Z [  script:es_extended] [INFO] Running migrations for ESX version v1.14.2
+2026-12-22T18:24:14.444985749Z [  script:es_extended] [esx_migration:v1.14.2:multicharDeleteIndexes] Indexing character deletion columns.
+2026-12-22T18:24:14.510768468Z [      script:esx_hud] [esx_hud] 1.16.0 mileage schema ready
+2026-12-22T18:24:14.512658492Z [      script:oxmysql] [10.11.20-MariaDB-ubu2204] ox_lib took 206.1191ms to execute a query!
+2026-12-22T18:24:14.512678690Z [      script:oxmysql] ALTER TABLE `users` ADD COLUMN `uuid` CHAR(36) NULL UNIQUE []
+2026-12-22T18:24:14.556746791Z [script:esx_adminmenu] [esx-adminmenu] Creating users firstname/lastname search index...
+2026-12-22T18:24:14.593556344Z [  script:es_extended] [esx_migration:v1.14.2:multicharDeleteIndexes] Migration complete.
+2026-12-22T18:24:14.596684852Z [script:esx_adminmenu] [esx-adminmenu] Created idx_adminmenu_first_last
+2026-12-22T18:24:14.614173488Z [  script:es_extended] [SUCCESS] Successfully completed migrations for ESX version v1.14.2
+2026-12-22T18:24:14.617592276Z [  script:es_extended] [INFO] Running migrations for ESX version v1.16.0
+2026-12-22T18:24:14.621698993Z [script:esx_adminmenu] [esx-adminmenu] Creating users lastname/firstname search index...
+2026-12-22T18:24:14.621726946Z [script:esx_whitelist] [esx_whitelist] [WARNING] Logging enabled but no webhook configured (set whitelist:webhook in server.cfg).
+2026-12-22T18:24:14.644802492Z [  script:es_extended] [es_extended] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:14.650185875Z [ script:esx_property] [esx_property] Imported 94 properties into SQL; properties.json was kept unchanged.
+2026-12-22T18:24:14.679931030Z [ script:esx_property] [esx_property] SQL storage ready
+2026-12-22T18:24:14.682053915Z [script:esx_adminmenu] [esx-adminmenu] Created idx_adminmenu_last_first
+2026-12-22T18:24:14.691344516Z [  script:es_extended] [INFO] ESX Legacy 1.16.3 initialized!
+2026-12-22T18:24:14.696704135Z [script:esx_adminmenu] [esx-adminmenu] Creating users phone search index...
+2026-12-22T18:24:14.726120183Z [script:esx_adminmenu] [esx-adminmenu] Created idx_adminmenu_phone
+2026-12-22T18:24:14.742266497Z [script:esx_adminmenu] [esx-adminmenu] Creating owned_vehicles search index idx_adminmenu_owned_owner_plate...
+2026-12-22T18:24:14.759169748Z [  script:es_extended] [SUCCESS] Successfully completed migrations for ESX version v1.16.0
+2026-12-22T18:24:14.770043780Z [script:esx_adminmenu] [esx-adminmenu] Created idx_adminmenu_owned_owner_plate
+2026-12-22T18:24:14.794671916Z [ script:esx_identity] [esx_identity] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:14.798418689Z [script:esx_adminmenu] [esx-adminmenu] Creating owned_vehicles search index idx_adminmenu_owned_type_plate...
+2026-12-22T18:24:14.823007321Z [script:esx_adminmenu] [esx-adminmenu] Created idx_adminmenu_owned_type_plate
+2026-12-22T18:24:14.835242229Z [     script:esx_skin] [esx_skin] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:14.837083289Z [script:esx_adminmenu] [esx-adminmenu] Creating admin_logs actor name index...
+2026-12-22T18:24:14.860235760Z [script:esx_adminmenu] [esx-adminmenu] Created idx_admin_logs_actor_name
+2026-12-22T18:24:14.864478476Z [script:esx_adminmenu] [esx-adminmenu] Creating admin_logs target name index...
+2026-12-22T18:24:14.888538262Z [script:esx_adminmenu] [esx-adminmenu] Created idx_admin_logs_target_name
+2026-12-22T18:24:14.895531656Z [script:esx_multichar] [esx_multicharacter] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:14.899879061Z [script:esx_adminmenu] [esx-adminmenu] Creating admin_logs action index...
+2026-12-22T18:24:14.954070367Z [script:esx_adminmenu] [esx-adminmenu] Created idx_admin_logs_action_only
+2026-12-22T18:24:14.957574938Z [script:esx_adminmenu] [esx-adminmenu] Database tables/indexes checked/created!
+2026-12-22T18:24:14.971867447Z [script:esx_datastore] [esx_datastore] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.059984374Z [script:esx_accessori] [esx_accessories] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.080271358Z [script:esx_multichar] [esx_multicharacter] 1.16.0 schema ready
+2026-12-22T18:24:15.093812751Z [script:esx_addonacco] [esx_addonaccount] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.162412726Z [script:esx_addoninve] [esx_addoninventory] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.206398320Z [    script:esx_death] [esx_death] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.214679172Z [script:esx_addonacco] [esx_addonaccount] Database schema ready.
+2026-12-22T18:24:15.338856778Z [script:esx_vehiclesh] [esx_vehicleshop] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:15.520102819Z [script:esx_ambulance] [esx_ambulancejob] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:15.551256471Z [  script:esx_banking] [esx_banking] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.587599167Z [  script:esx_banking] [esx_banking] Database schema ready.
+2026-12-22T18:24:15.596561985Z [   script:esx_status] [esx_status] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.654096686Z [script:esx_basicneed] [esx_basicneeds] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.699808462Z [  script:esx_billing] [esx_billing] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.741712429Z [  script:esx_billing] [esx_billing] Database schema ready.
+2026-12-22T18:24:15.757651509Z [     script:esx_boat] [esx_boat] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.799975605Z [  script:esx_license] [esx_license] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:15.812258384Z [  script:esx_license] [esx_license] Database schema ready.
+2026-12-22T18:24:15.862629437Z [script:esx_dmvschool] [esx_dmvschool] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:15.929548177Z [    script:esx_drugs] [esx_drugs] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:15.960055680Z [   script:esx_garage] [esx_garage] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:16.016869651Z [script:esx_joblistin] [esx_joblisting] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:16.112656448Z [     script:esx_jobs] [esx_jobs] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:16.172664530Z [  script:esx_society] [esx_society] SQL catalog 1.16.0 ready (default): 0 missing record(s) prepared
+2026-12-22T18:24:16.273828248Z [script:esx_mechanicj] [esx_mechanicjob] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:16.339348719Z [script:esx_optionaln] [esx_optionalneeds] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:16.475106920Z [script:esx_policejob] [esx_policejob] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:16.519489109Z [   script:esx_garage] [esx_garage] db migration applied: 3 column(s) added, 0 column(s) adjusted, 6 index(es) added, 0 legacy impound row(s) converted
+2026-12-22T18:24:16.575542343Z [  script:esx_taxijob] [esx_taxijob] SQL catalog 1.16.0 ready (en): 0 missing record(s) prepared
+2026-12-22T18:24:16.621009364Z [script:esx_weaponsho] [esx_weaponshop] SQL catalog 1.16.0 ready (en): 1 missing record(s) prepared
+2026-12-22T18:24:19.006070502Z [    script:pma-voice] [WARNING] It's recommended to have 'voice_useSendingRangeOnly' set to false, you can do that with 'setr voice_useSendingRangeOnly false', this makes clients ignore the position information sent from the client.
